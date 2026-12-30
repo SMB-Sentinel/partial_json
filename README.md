@@ -219,7 +219,7 @@ the document is a flat `Value` view and not a tree, `Limits` is a plain
 struct without `with_*` builders, `Error.path` is text, and there is no
 `parse` in this package to compare with.
 
-Tested on Blood 0.0.23.
+Tested on Blood 0.0.28.
 
 Experimental: Blood is pre-alpha and may break this.
 
